@@ -6,7 +6,9 @@ Please credit this tool by referencing the following paper:
 
 # Aim 
 
-
+This tool has been developed to compare two high-dimensional data sets for different purposes:
+* Determine whether two data sets contain the same data or are substantially different
+* Determine the likelihood that two data sets have been generated from the same underlying model
 
 # Input
 
