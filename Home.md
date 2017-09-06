@@ -1,6 +1,6 @@
 Welcome to the visualComparator wiki!
 
-# GUI basics
+# Input
 
 ![GUI](https://i.imgur.com/sclkwEx.png)
 
@@ -16,7 +16,21 @@ Welcome to the visualComparator wiki!
 
 **E**: clear all fields
 
+# Output
 
+## Marginals
+
+The top two plots are ecdf (empirical cumulative distribution function) comparisons between the two datasets. More precisely, the leftmost top figure shows ecdf of data set#1 (blue) and data set#2 (dotted red) for the first set (e.g. summation of variables 1 to 10 in the above example). The rightmost top figure shows ecdf of data set#1 (blue) and data set#2 (dotted red) for the second set (e.g. summation of variables 11 to 20 in the above example). 
+
+The blue and red curves should, ideally, match (almost) exactly if the data sets come from the same underlying model.
+
+The vertical yellow line highlights the maximum deviation between the two (deviation magnitude is shown in the plot title as MVD – maximum vertical deviation). 
+
+The Kolmogorov-Smirnoff test is used to extract a p-value from this comparison. This p-value can be interpreted as the likelihood that such an MVD can be observed if the two datasets have been obtained from the same underlying model. For a good match between historical and sampled data, this p-value must be high, ideally above 0.05. 
+
+However, it is important to keep in mind that:
+*  variable aggregation reduces the power of this test. When many variables are aggregated together, we would expect p-value to be much higher (e.g. > 0.1) in most cases. 
+* Statistical tests cannot be used to accept the null hypothesis (in this case H0: data set #1 and #2 originate from the same model), but rather can be used to reject the null hypothesis. 
 
 
 
