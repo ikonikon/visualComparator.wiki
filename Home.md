@@ -2,7 +2,7 @@ Welcome to the visualComparator wiki!
 
 Please credit this tool by referencing the following paper:
 
-`M. Sun, I. Konstantelos and G. Strbac, “Evaluating Composite Approaches to Modelling High-Dimensional Stochastic Variables in Power Systems”, _Power Systems Computation Conference (PSCC)_, Genoa, 2016.`
+> M. Sun, I. Konstantelos and G. Strbac, “Evaluating Composite Approaches to Modelling High-Dimensional Stochastic Variables in Power Systems”, _Power Systems Computation Conference (PSCC)_, Genoa, 2016.
 
 # Aim 
 
